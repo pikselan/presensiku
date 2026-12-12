@@ -1,0 +1,23 @@
+# PlatformIO build output
+.pio/
+.pioenvs/
+.piolibdeps/
+platformio.sconsign.dblite
+
+# Host test build products
+.host_build/
+*.o
+*.obj
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Never commit real credentials or local overrides
+secrets.h
+*.local.ini
+
+# Third-party headers fetched by tools/fetch_test_deps.sh (not vendored)
+test/host/vendor/

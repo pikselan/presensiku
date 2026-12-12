@@ -1,0 +1,20 @@
+# Node / frontend (placeholder for the website part of the project)
+node_modules/
+.next/
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PlatformIO / ESP32 firmware build artifacts
+firmware_esp32/.pio/
+firmware_esp32/.host_build/
+
+# Secrets and local overrides
+.env
+.env.local
+secrets.h
